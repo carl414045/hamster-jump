@@ -1,0 +1,6 @@
+{
+  "name": "動物奔跑",
+  "description": "手機專用彩色像素風橫向捲軸跑酷遊戲，扮演倉鼠、熊貓或小白熊跳躍躲避障礙物並收集美味得分物。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
